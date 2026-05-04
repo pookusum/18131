@@ -18,7 +18,7 @@
 ## Optimization (for future incoming data)
 
 - Instead of sorting every time:
-  - We can use a Min Heap of size 10
+- We can use a Min Heap of size 10
 - This keeps only top 10 notifications efficiently
 - Time complexity improves to O(log n)
 
